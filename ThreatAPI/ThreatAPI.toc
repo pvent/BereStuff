@@ -1,0 +1,8 @@
+## Interface: 20503
+## Title: Threat API Classic
+## Notes: Server threat bridge for SimpleThreat; Details-compatible returns
+## Author: insuna; compatibility fixes by pvent
+## Version: 0.0.3
+## SavedVariables: ThreatAPIDB
+
+ThreatApi.lua
